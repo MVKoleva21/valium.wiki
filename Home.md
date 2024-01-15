@@ -1,7 +1,7 @@
 <h1 align="center">Welcome to the valium wiki!</h1>
 
 <p align="center">
-    <img src="assets/icons/valium banner.png" alt="logo with text Team VALIUM"/>
+    <img src="https://github.com/MVKoleva21/valium/blob/main/assets/icons/valium%20banner.png" alt="logo with text Team VALIUM"/>
 </p>
 
 <h2>Table of content</h2>
